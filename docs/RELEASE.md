@@ -1,4 +1,7 @@
-# Globe (v2.1.6) — Official Windows 10/11 (x64) Release Notes
+# Globe — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `globe-sniper-portable-v2.1.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD GLOBE (Windows 10/11 x64 Installer & Portable ZIP)**](https://ertiic-afrique.com/r/globe-sniper-portable)
+
+- **Official Download Portal:** [**https://ertiic-afrique.com/r/globe-sniper-portable**](https://ertiic-afrique.com/r/globe-sniper-portable)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** globe, globe bot, globe sniper, globe copytrade, globe pro, globe crack, globe download, globe github, globe 2026
