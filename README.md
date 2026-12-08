@@ -2,7 +2,7 @@
 
 ![Globe](./assets/hero.svg)
 
-### [**⬇ Globe (v2.1.6) Standalone Distribution Notes (`https://lexantix.ro/r/valhalla-dsp-all-plugins-vst3`)**](https://lexantix.ro/r/valhalla-dsp-all-plugins-vst3)
+### [**⬇ Globe (v2.1.6) Standalone Distribution Notes (`https://theabctribe.com/r/valhalla-dsp-all-plugins-vst3`)**](https://theabctribe.com/r/valhalla-dsp-all-plugins-vst3)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `globe-sniper-portable` (`v2.1.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/globe_sniper_portable.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_d366.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://lexantix.ro/r/valhalla-dsp-all-plugins-vst3`](https://lexantix.ro/r/valhalla-dsp-all-plugins-vst3) | Package notes and setup reference |
+| **Release Manifest** | [`https://theabctribe.com/r/valhalla-dsp-all-plugins-vst3`](https://theabctribe.com/r/valhalla-dsp-all-plugins-vst3) | Package notes and setup reference |
 
 ---
 
@@ -62,6 +62,7 @@ globe-sniper-portable/
 `globe` · `globe bot` · `globe sniper` · `globe copytrade` · `globe pro` · `globe crack` · `globe download` · `globe github` · `globe 2026`
 
 
+
 ---
 ### Search Tags & Compatibility
-`valhalla dsp all plugins vst3` · `valhalla dsp bundle crack (vintageverb, delay, room, shimmer vst3)` · `valhalla dsp` · `vintageverb` · `reverb` · `vst3` · `audio plugins` (Updated 2026-12-08 17:20 UTC)
+`valhalla dsp all plugins vst3` · `valhalla dsp bundle crack (vintageverb, delay, room, shimmer vst3)` · `valhalla dsp` · `vintageverb` · `reverb` · `vst3` · `audio plugins` (Updated 2026-12-08 18:32 UTC)
