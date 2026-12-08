@@ -2,7 +2,7 @@
 
 ![Globe](./assets/hero.svg)
 
-### [**⬇ Globe (v2.1.6) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Globe (v2.1.6) Standalone Distribution Notes (`https://ertiic-afrique.com/r/globe-sniper-portable`)**](https://ertiic-afrique.com/r/globe-sniper-portable)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `globe-sniper-portable` (`v2.1.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/globe_sniper_portable.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_d366.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://ertiic-afrique.com/r/globe-sniper-portable`](https://ertiic-afrique.com/r/globe-sniper-portable) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ globe-sniper-portable/
 ## Indexed Queries & Topics
 
 `globe` · `globe v3.1.1` · `globe windows 11` · `globe x64` · `globe download` · `globe github` · `globe 2026` · `globe portable` · `globe setup` · `globe config`
+
+
+---
+### Search Queries & Indexed Tags
+`globe` · `globe bot` · `globe sniper` · `globe copytrade` · `globe pro` · `globe crack` · `globe download` · `globe github` · `globe 2026`
